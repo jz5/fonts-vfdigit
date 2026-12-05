@@ -11,7 +11,7 @@ https://github.com/jz5/fonts-vfdigit/tree/main/release
 
 ## Description and samples
 
-See https://pronama.jp/vfdigit/
+See [書体ラボ (fonts.pronama.jp)](https://fonts.pronama.jp/posts/vfdigit) (in Japanese).
 
 ## License
 
